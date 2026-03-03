@@ -1,4 +1,4 @@
-# Wiki de Sistema de Boletería
+# Wiki_de_Sistema_de_Boletería
 
 ## Proyecto Eventos
 
