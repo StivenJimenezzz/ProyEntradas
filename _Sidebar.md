@@ -7,3 +7,5 @@ diseño
 [Prototipos](Prototipos)
 
 [Requerimientos](Requerimientos)
+
+[Wiki de Sistema de Boletería](Wiki de Sistema de Boletería)
