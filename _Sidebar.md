@@ -1,6 +1,6 @@
 diseño
 
-[Diagrama de casos de uso](Diagrama_de_casos_de_uso)
+[Diagrama de casos de uso](Diagramadecasosdeuso)
 
 [Diagrama de clases](Diagrama_de_clases)
 
