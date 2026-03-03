@@ -6,4 +6,4 @@ diseño
 
 [Prototipos](Prototipos)
 
-[Requerimientos del Sistema](Requerimientos)
+[Requerimientos](Requerimientos)
