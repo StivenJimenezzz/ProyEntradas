@@ -8,4 +8,4 @@ diseño
 
 [Requerimientos](Requerimientos)
 
-[Wiki_de_Sistema_de_Boletería](Wiki_de_Sistema_de_Boletería)
+[Descripción](Descripción)
