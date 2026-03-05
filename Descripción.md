@@ -1,4 +1,4 @@
-# Wiki_de_Sistema_de_Boletería
+# Descripción
 
 ## Proyecto Eventos
 
@@ -7,7 +7,6 @@
 | Ingeniero | Correo | Rol |
 |-----------|--------|------|
 | Deivid Avila Valencia | devidm-avilav@unilibre.edu.co | Desarrollador |
-| Stiven Jimenez Ardila | jhoans-jimenez@unilibre.edu.co | Desarrollador |
 
 ---
 
